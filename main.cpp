@@ -36,22 +36,26 @@ void findHighestSalary(int id[], float salary[], int n)
 }
 int main()
 {
-    int id[100], age[100], n;
-    float salary[100];
+    int id[100], hours[100], n;
+    float wage[100], salary[100];
 
-    cout << "Enter number of employees: ";
-    cin >> n;
+ cout << "Enter number of employees: ";
+cin >> n;
 
-    addEmployees(id, age, salary, n);
+for (int i = 0; i < n; i++)
+{
+    cout << "\nEnter employee ID: ";
+    cin >> id[i];
 
-    cout << "\n--- EMPLOYEE LIST ---\n";
+    cout << "Enter working hours: ";
+    cin >> hours[i];
 
-    for (int i = 0; i < n; i++)
-    {
-        cout << "\nID: " << id[i] << endl;
-        cout << "Age: " << age[i] << endl;
-        cout << "Salary: " << salary[i] << endl;
-    }
-    findHighestSalary(id, salary, n);
+    cout << "Enter hourly wage: ";
+    cin >> wage[i];
+
+    salary[i] = hours[i] * wage[i];
+}
+
+displayEmployees(id, hours, wage, salary, n);
     return 0;
 }
