@@ -16,10 +16,5 @@ me pagën më të lartë.
 g++ main.cpp -o app
 ./app          # në Windows: app.exe
 
-## Ekipi
-- Bardh Rexhepi, Altin Thaqi: addEmployees / futja e të dhënave
-- Albiona Duraku: displayEmployees
-- Driola Dellova: findHighestSalary
-
 ## Struktura e projektit
 - main.cpp: të gjitha funksionet dhe main()
