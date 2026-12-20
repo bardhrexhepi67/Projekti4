@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-void addEmployees(int id[], int age[], float salary[], int n)
+void addEmployees(int id[], int age[], int n)
 {
     for (int i = 0; i < n; i++)
     {
@@ -12,21 +12,39 @@ void addEmployees(int id[], int age[], float salary[], int n)
 
         cout << "Enter employee age: ";
         cin >> age[i];
+    }
+}
 
-        cout << "Enter employee salary: ";
-        cin >> salary[i];
+void calculateSalary(float hours[], float wage[], float salary[], int n)
+{
+    for (int i = 0; i < n; i++)
+    {
+        salary[i] = hours[i] * wage[i];
     }
 }
 
 int main()
 {
     int id[100], age[100], n;
-    float salary[100];
+    float hours[100], wage[100], salary[100];
 
     cout << "Enter number of employees: ";
     cin >> n;
 
-    addEmployees(id, age, salary, n);
+    addEmployees(id, age, n);
+
+    for (int i = 0; i < n; i++)
+    {
+        cout << "\nEmployee ID " << id[i] << endl;
+
+        cout << "Enter working hours: ";
+        cin >> hours[i];
+
+        cout << "Enter hourly wage: ";
+        cin >> wage[i];
+    }
+
+    calculateSalary(hours, wage, salary, n);
 
     cout << "\n--- EMPLOYEE LIST ---\n";
 
