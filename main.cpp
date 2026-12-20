@@ -18,6 +18,22 @@ void addEmployees(int id[], int age[], float salary[], int n)
     }
 }
 
+void findHighestSalary(int id[], float salary[], int n)
+{
+    int maxIndex = 0;
+
+    for (int i = 1; i < n; i++)
+    {
+        if (salary[i] > salary[maxIndex])
+        {
+            maxIndex = i;
+        }
+    }
+
+    cout << "\nEmployee with highest salary:";
+    cout << "\nID: " << id[maxIndex];
+    cout << "\nSalary: " << salary[maxIndex] << endl;
+}
 int main()
 {
     int id[100], age[100], n;
@@ -36,6 +52,6 @@ int main()
         cout << "Age: " << age[i] << endl;
         cout << "Salary: " << salary[i] << endl;
     }
-
+    findHighestSalary(id, salary, n);
     return 0;
 }
