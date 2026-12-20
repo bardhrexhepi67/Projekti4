@@ -20,18 +20,6 @@ void addEmployees(int id[], int hours[], float wage[], float salary[], int n)
     }
 }
 
-void displayEmployees(int id[], int hours[], float wage[], float salary[], int n)
-{
-    cout << "\nAll employees:\n";
-    for (int i = 0; i < n; i++)
-    {
-        cout << "ID: " << id[i]
-             << " | Hours: " << hours[i]
-             << " | Wage: " << wage[i]
-             << " | Salary: " << salary[i] << endl;
-    }
-}
-
 void findHighestSalary(int id[], float salary[], int n)
 {
     int maxIndex = 0;
@@ -62,7 +50,7 @@ int main()
     }
 
     addEmployees(id, hours, wage, salary, n);
-    displayEmployees(id, hours, wage, salary, n);
+    // displayEmployees(id, hours, wage, salary, n);  // TODO: enable when the other student's function is merged
     findHighestSalary(id, salary, n);
 
     return 0;
